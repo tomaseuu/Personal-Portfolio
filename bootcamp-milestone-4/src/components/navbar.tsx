@@ -58,7 +58,7 @@ export default function Navbar() {
 			      Links are just Next.js wrapper arounds <a> elements anyways
          */}
         <Link href="/">Home</Link>
-        <Link href="/blogs">Blogs</Link>
+        <Link href="/blogs">Videos</Link>
         <Link href="/portfolios">Portfolio</Link>
         <Link href="/resume">Resume</Link>
         <Link href="/contact">Contact</Link>

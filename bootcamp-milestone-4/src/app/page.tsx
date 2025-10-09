@@ -41,9 +41,8 @@ export default function Home() {
               <span id="typed"></span>
             </h1>
             <p>
-              Rising Junior CS student at Cal Poly San Luis Obispo and aspiring
-              Software Engineer, passionate about learning, building cool
-              things, and growing as both a developer and a person.
+              Rising senior in Computer Science at Cal Poly San Luis Obispo who loves learning, creating, and bringing ideas to life through code.
+              I am driven by curiosity and a desire to build things that feel thoughtful, personal, and fun!
             </p>
           </div>
         </div>
@@ -53,28 +52,26 @@ export default function Home() {
         <div className={styles.infoCard}>
           <h3>About Me</h3>
           <p>
-            Hi, I’m Thomas, a junior computer science
-            student who loves creating, building, and bringing ideas to life.
-            I’m always exploring new technologies, challenging myself to grow,
-            and finding joy in the process. Whether that’s through writing clean
-            code, designing thoughtful user interfaces, or collaborating with
-            others on meaningful projects. My passion lies in turning ideas into
-            real, usable things that can help people, and I’m always eager to
-            learn something new and push my skills a little further each day.
+            Hello, <strong>I am Thomas Le</strong>, fascinated by how small ideas evolve from a sketch on paper to something people can interact with and enjoy. 
+            What excites me most is the journey, such as <strong>exploring new tools</strong>, <strong>iterating on design</strong>, and <strong>collaborating with people</strong> who care 
+            about making technology feel thoughtful and human. Every project teaches me a little more about how <strong>creativity</strong> and code 
+            come together to make something meaningful. I see every idea as a story waiting to be told, built through<strong>trial, error, 
+            and curiosity</strong>. Whether it is a personal experiment or a collaborative project, I aim to create things that feel genuine, 
+            purposeful, and a little bit unexpected.
           </p>
         </div>
 
         <div className={styles.infoCard}>
           <h3>Hobbies</h3>
           <p>
-            In my free time, I love diving into things that fuel my creativity
-            and keep me grounded. Whether it’s reading a good book, hitting the
-            gym to stay healthy, or editing videos for my YouTube channel, I’m
-            always finding ways to express myself and grow. Video editing is
-            where a lot of my creativity shines. I love turning moments into
-            stories and sharing them with others. I also enjoy unwinding with a
-            good Korean drama or catching up on One Piece, and I’m constantly
-            saving inspiration from Pinterest to keep my ideas flowing.
+            In my free time, I love diving into things that fuel my creativity and keep me grounded. 
+            Whether it is <strong>reading a good book, hitting the gym, playing pickleball, or editing videos for my YouTube channel</strong>, 
+            I am always finding new ways to express myself and grow.  
+            <strong>Video editing</strong> is where a lot of my creativity shines. I love turning everyday moments into stories worth sharing. 
+            Lately, I have also been getting into <strong>self-help books</strong> with the goal of always <strong>becoming a better version of myself everyday</strong>. 
+            And when I need to unwind, you will probably find me watching a good Korean drama or catching up on One Piece, 
+            with a Pinterest board full of inspiration open somewhere in the background.
+
           </p>
         </div>
 

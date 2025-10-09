@@ -3,13 +3,13 @@ import React from "react";
 import styles from "./blog.module.css";
 import connectDB from "@/database/db";
 import Blog from "@/database/blogSchema";
-import Comment from "@/components/comments";
+// import Comment from "@/components/comments";
 
-type CommentType = {
-  user: string;
-  comment: string;
-  time: Date;
-};
+// type CommentType = {
+//   user: string;
+//   comment: string;
+//   time: Date;
+// };
 
 async function getBlogs() {
   await connectDB(); // function from db.ts before
@@ -28,12 +28,12 @@ async function getBlogs() {
 export default async function Blogs() {
   const list_of_blogs = await getBlogs();
   if (!list_of_blogs) {
-    return <div> Blog Not Found </div>;
+    return <div> Video Not Found </div>;
   } else {
     return (
       <div className={styles.blogPage}>
         <section className={styles.intro}>
-          <h1 className={styles.pageTitle}>My Blogs</h1>
+          <h1 className={styles.pageTitle}>My Videos</h1>
         </section>
 
         <div className={styles.blogContainer}>
@@ -47,13 +47,13 @@ export default async function Blogs() {
                 image={blog.image}
                 comments={blog.comments}
               />
-
+{/* 
               <div className={styles.commentsSection}>
                 <h4>Comments:</h4>
                 {blog.comments.map((comment: CommentType, idx: number) => (
                   <Comment key={idx} comment={comment} />
                 ))}
-              </div>
+              </div> */}
             </div>
           ))}
         </div>

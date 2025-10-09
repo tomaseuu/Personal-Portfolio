@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import styles from "../blogPages.module.css";
-import CommentForm from "@/components/addComments";
+// import CommentForm from "@/components/addComments";
 import connectDB from "@/database/db";
 import Blog from "@/database/blogSchema";
 
@@ -52,7 +52,7 @@ export default async function BlogPost({
           </div>
         </div>
 
-        <div className={styles.commentSection}>
+        {/* <div className={styles.commentSection}>
           <h4 className={styles.commentTitle}>Comments: </h4>
           {blog.comments?.length > 0 ? (
             blog.comments.map(
@@ -74,7 +74,7 @@ export default async function BlogPost({
             <p>No comments yet. Be the first to comment!</p>
           )}
           <CommentForm slug={slug} />
-        </div>
+        </div> */}
       </div>
     </main>
   );

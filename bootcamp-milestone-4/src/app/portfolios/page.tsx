@@ -2,15 +2,15 @@ import Image from "next/image";
 import styles from "./portfolio.module.css";
 import connectDB from "@/database/db";
 import Portfolio from "@/database/portfolioSchema";
-import Comment from "@/components/comments";
-import CommentForm from "@/components/addComments";
+// import Comment from "@/components/comments";
+// import CommentForm from "@/components/addComments";
 import React from "react";
 
-type CommentType = {
-  user: string;
-  comment: string;
-  time: Date;
-};
+// type CommentType = {
+//   user: string;
+//   comment: string;
+//   time: Date;
+// };
 
 async function getPortfolios() {
   await connectDB();
@@ -54,7 +54,7 @@ export default async function Portfolios() {
                   height={333}
                 />
               </a>
-
+{/* 
               <div className={styles.commentsSection}>
                 <h4>Comments:</h4>
                 {portfolio.comments.map((comment: CommentType, idx: number) => (
@@ -62,7 +62,7 @@ export default async function Portfolios() {
                 ))}
 
                 <CommentForm slug={portfolio.slug} />
-              </div>
+              </div> */}
 
               <figcaption className={styles.collageFigcaption}>
                 {portfolio.caption}
