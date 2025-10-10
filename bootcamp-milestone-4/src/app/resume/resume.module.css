@@ -1,77 +1,110 @@
 /* Resume Section */
+/* Background & Layout */
+.resumeBody {
+  background: rgb(78, 105, 152);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0 0 80px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* Title */
 .pageTitle {
-  font-size: xx-large;
-  font-family: "Georgia", serif;
+  font-size: 2.2rem;
   color: #ffffff;
   text-align: center;
   font-weight: bold;
-  padding: 20px;
+  margin-top: 40px;
+  margin-bottom: 20px;
 }
 
+/* Resume Container */
 .resume {
-  background-color: white;
-  padding: 50px 20px;
-  border-radius: 10px;
-  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  padding: 50px 60px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
   max-width: 900px;
-  margin: 20px auto;
-  font-family: Arial, sans-serif;
-  margin-bottom: auto;
+  width: 90%;
+  margin-bottom: 40px;
+  line-height: 1.6;
 }
 
 .resume em {
   font-style: italic;
-}
-
-.resumeBody {
-  background: rgb(78, 105, 152);
-  position: relative;
-  min-height: 100vh;
-  padding: 0 0 60px 0;
-  margin: 0;
-  font-family: Arial;
+  color: #555;
 }
 
 /* Header */
 .header {
   text-align: center;
-  margin-bottom: 20px;
+  margin-bottom: 25px;
 }
 
 .header h2 {
   font-size: 28px;
-  margin-bottom: 5px;
+  color: rgb(78, 105, 152);
+  margin-bottom: 6px;
 }
 
-.header p a {
+.header p {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.5;
+}
+
+.header a {
   color: rgb(78, 105, 152);
   text-decoration: none;
-  font-weight: bold;
+  font-weight: 600;
+  transition: color 0.25s ease;
 }
 
-.header p a:hover {
+.header a:hover {
   color: rgb(134, 195, 247);
 }
 
-/* Section and Entries */
+/* Section Titles */
 .sectionTitle {
-  font-weight: bold;
-  font-size: 24px;
-  margin-bottom: 10px;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 12px;
   color: rgb(78, 105, 152);
+  border-bottom: 2px solid rgba(78, 105, 152, 0.3);
+  padding-bottom: 4px;
+}
+
+/* Entries */
+.entry {
+  margin-bottom: 25px;
 }
 
 .entry h3 {
-  font-size: 20px;
-  font-weight: bold;
-  margin-bottom: 5px;
+  font-size: 18.5px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 4px;
 }
 
 .entry p {
-  margin-bottom: 10px;
+  margin-bottom: 8px;
+  color: #555;
+  font-size: 15px;
 }
 
-/* Download button */
+.entry ul {
+  margin: 0 0 10px 20px;
+  color: #333;
+}
+
+.entry li {
+  margin-bottom: 6px;
+}
+
+/* Download Section */
 .downloadSection {
   text-align: center;
   margin-bottom: 30px;
@@ -79,23 +112,45 @@
 
 .downloadButton {
   background-color: rgb(78, 105, 152);
-  color: rgb(255, 255, 255);
-  padding: 15px 30px;
-  border-radius: 5px;
+  color: #fff;
+  padding: 14px 26px;
+  border-radius: 8px;
   text-decoration: none;
   display: inline-flex;
   align-items: center;
-  font-family: Arial, sans-serif;
-  font-size: 18px;
-  transition: background-color 0.3s ease;
+  justify-content: center;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  transition: all 0.3s ease;
 }
 
 .downloadButton:hover {
   background-color: rgb(134, 195, 247);
+  transform: translateY(-2px);
 }
 
 .downloadButton .icon {
   margin-right: 10px;
-  width: 100px;
-  height: 100px;
+  width: 28px;
+  height: 28px;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+  .resume {
+    padding: 30px 25px;
+  }
+
+  .pageTitle {
+    font-size: 1.8rem;
+  }
+
+  .sectionTitle {
+    font-size: 20px;
+  }
+
+  .entry h3 {
+    font-size: 17px;
+  }
 }
