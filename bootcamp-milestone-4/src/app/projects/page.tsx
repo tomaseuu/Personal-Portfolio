@@ -8,30 +8,37 @@ export default function Projects() {
     {
       title: "Luma Leaf",
       description:
-        "An online photobooth that lets users take pictures, drag and drop them into a photostrip, and generate shareable QR links.",
-      image: "/projects/luma-leaf.png",
+        "(STILL ONGOING) An online photobooth that lets users take pictures, drag and drop them into a photostrip, and generate shareable QR links.",
+      image: "/luma-leaf.png",
       link: "https://luma-leaf-sepia.vercel.app",
     },
     {
       title: "Boomerang",
       description:
-        "A return tracking web app built with Express and React Native to manage refunds and orders efficiently.",
-      image: "/projects/boomerang.png",
+        " (STILL ONGOING) A return tracking web app built with Express and React Native to manage refunds and orders efficiently.",
+      image: "/boomerang.png",
       link: "https://github.com/tomaseuu/boomerang-app",
     },
     {
       title: "Pomodoro Timer",
       description:
         "A clean productivity timer that helps users focus with adjustable work and break sessions.",
-      image: "/projects/pomodoro.png",
-      link: "https://github.com/tomaseuu/pomodoro",
+      image: "/pomodoro.png",
+      link: "https://github.com/tomaseuu/focus-fruit",
     },
     {
       title: "Hack4Impact Project",
       description:
-        "Collaborated with a team to build a responsive web platform for the Central Coast Heritage Tree Foundation using React and MongoDB.",
-      image: "/projects/hack4impact.png",
-      link: "https://hack4impact.org/",
+        "Collaborated with a team to build a responsive web platform for the Central Coast Heritage Tree Foundation using React and MongoDB. Check out their website and click on (Heritage Tree Inventory)! Once you sign up, you will be able to see our updates!",
+      image: "/hack4impact.png",
+      link: "https://centralcoastheritagetreefoundation.org/",
+    },
+    {
+      title: "Into the Mind - 2D Game",
+      description:
+        "A personal 2D Java pixel world game built with Processing, where characters like wizards, dragons, and a K-pop hero interact to reflect emotions and healing through gameplay.",
+      image: "/into-the-mind.png",
+      link: "https://github.com/tomaseuu/into-the-mind-pixelworld",
     },
   ];
 
