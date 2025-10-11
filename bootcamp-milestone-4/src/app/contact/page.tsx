@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import styles from "./contact.module.css";
-import emailjs from "emailjs-com";
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -22,27 +21,32 @@ export default function Contact() {
     }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
+ const handleSubmit = async (e: React.FormEvent) => {
+  e.preventDefault();
+  setStatus("");
 
-    if (!formData.name || !formData.email || !formData.message) {
-      setStatus("Please fill in all fields.");
-      return;
-    }
+  if (!formData.name || !formData.email || !formData.message) {
+    setStatus("Please fill in all fields.");
+    return;
+  }
 
-    emailjs
-      .send("service_q1zf2h7", "website_ip5xw39", formData, "fNhUcZtPS1NsJ3AYT")
-      .then(
-        () => {
-          setStatus("Email sent successfully!");
-          setFormData({ name: "", email: "", message: "" });
-        },
-        (error) => {
-          console.log(error);
-          setStatus("Failed to send email. Please try again.");
-        }
-      );
-  };
+  try {
+    const res = await fetch("/api/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(formData),
+    });
+
+    if (!res.ok) throw new Error(await res.text());
+
+    setStatus("Email sent successfully!");
+    setFormData({ name: "", email: "", message: "" });
+  } catch (err) {
+    console.error(err);
+    setStatus("Failed to send email. Please try again.");
+  }
+};
+
 
   return (
     <div>
