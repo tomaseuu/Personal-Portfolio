@@ -23,7 +23,7 @@ export default function Resume() {
             height={32}
             className="icon"
           />
-          <span>Download My Resume (PDF)</span>
+          <span>Download My Full Resume Here (PDF)</span>
         </a>
       </div>
 
@@ -67,11 +67,12 @@ export default function Resume() {
           <div className={styles.entry}>
             <h3>California Polytechnic State University, San Luis Obispo</h3>
             <p>
-              <em>B.S. in Computer Science, Minor in Bioinformatics</em> &nbsp;|&nbsp; Sept. 2022 – June 2026
+              <em>B.S. in Computer Science, Minor in Bioinformatics</em>
+              &nbsp;|&nbsp; Sept. 2022 – June 2026
             </p>
             <p>
-              <b>Relevant Coursework:</b> Software Engineering, Data Structures, Design &amp; Analysis of Algorithms,
-              Databases, Artificial Intelligence, Bioinformatics Algorithms
+              <b>Relevant Coursework:</b> Software Engineering, Data Structures, Design &amp;
+              Analysis of Algorithms, Databases, Artificial Intelligence, Bioinformatics
             </p>
           </div>
         </section>
@@ -86,10 +87,10 @@ export default function Resume() {
               <em>Cal Poly SLO &nbsp;|&nbsp; Oct. 2024 – Present</em>
             </p>
             <ul>
-              <li>Built responsive UI with React and Chakra UI for nonprofit tree-care workflows.</li>
-              <li>Connected a Next.js frontend to a MongoDB backend for data entry and retrieval.</li>
-              <li>Implemented a paginated/scrollable records table with React Hooks and Chakra Table.</li>
-              <li>Collaborated across design/dev to ship milestones with clear communication.</li>
+              <li>Developed a responsive website for the Central Coast Heritage Tree Foundation using React and Chakra UI.</li>
+              <li>Connected a Next.js frontend with a MongoDB backend to manage tree inventory data.</li>
+              <li>Built a dynamic data table with React Hooks for smooth browsing and editing of hundreds of tree records.</li>
+              <li>Collaborated with designers and developers to meet deadlines with clear communication and attention to detail.</li>
             </ul>
           </div>
 
@@ -99,10 +100,10 @@ export default function Resume() {
               <em>Cal Poly SLO &nbsp;|&nbsp; Jan. 2025 – Present</em>
             </p>
             <ul>
-              <li>Engineered decision-tree models to predict UTI pathogens from 80k+ EHR records.</li>
-              <li>Led data cleaning/feature prep in Python (Pandas) to boost model accuracy.</li>
-              <li>Explored reproducible pipelines and multi-label evaluation; documented findings.</li>
-              <li>Researched genome tooling (e.g., Galaxy Project) to validate predictions.</li>
+              <li>Engineered decision-tree models to predict UTI pathogens from 80k+ patient medical records.</li>
+              <li>Led data cleaning and feature preparation to improve model performance and reproducibility.</li>
+              <li>Integrated multi-label learning pipelines and automated runs through scripted APIs.</li>
+              <li>Researched genome analysis tools (e.g., Galaxy Project) to enhance prediction accuracy and documentation.</li>
             </ul>
           </div>
 
@@ -112,72 +113,75 @@ export default function Resume() {
               <em>San Luis Obispo, CA &nbsp;|&nbsp; June 2025 – July 2025</em>
             </p>
             <ul>
-              <li>Designed an ETL pipeline (Claude Sonnet) converting transcripts into structured JSON for APIs.</li>
-              <li>Developed backend/data infra for a course-planning platform used by students/advisors.</li>
-              <li>Built low-latency storage with AWS DynamoDB and documented API contracts.</li>
+              <li>Designed and deployed an ETL pipeline (Claude Sonnet) to convert transcripts into structured JSON for APIs.</li>
+              <li>Developed backend infrastructure for a course-planning tool serving students and academic advisors.</li>
+              <li>Created databases and APIs using AWS DynamoDB for scalable, low-latency storage.</li>
+              <li>Improved platform accessibility for first-generation CSU students by reducing information friction.</li>
             </ul>
           </div>
         </section>
 
         {/* Projects */}
         <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>Projects</h2>
+          <h2 className={styles.sectionTitle}>Technical Projects</h2>
 
           <div className={styles.entry}>
             <h3>Online Photobooth</h3>
-            <p>
-              <em>React, TypeScript, Next.js, MongoDB, Tailwind</em>
-            </p>
+            <p><em>React, TypeScript, Next.js, Tailwind</em></p>
             <ul>
-              <li>Implemented live multi-photo sessions with filters, countdowns, and photostrip previews.</li>
-              <li>Added 10-minute QR share links via custom Next.js API routes.</li>
-              <li>Deployed on Vercel with CI/CD.</li>
+              <li>Built front-end architecture for photo capture, countdowns, and real-time rendering.</li>
+              <li>Implemented session-based storage and dynamic photostrip generation.</li>
+              <li>Added temporary QR share links for secure short-term access and better sharing UX.</li>
             </ul>
           </div>
 
           <div className={styles.entry}>
-            <h3>Pomodoro Productivity App</h3>
-            <p>
-              <em>React, JavaScript, Azure, GitHub Actions</em>
-            </p>
+            <h3>Boomerang Refund Tracker App</h3>
+            <p><em>React Native, Expo, TypeScript</em></p>
             <ul>
-              <li>Timer, to-do list, and calendar with persistent user state via backend API.</li>
-              <li>Backend deployed on Microsoft Azure; automated builds/tests with GitHub Actions.</li>
+              <li>Collaborated on a mobile refund-tracking app using Google’s official Gmail API.</li>
+              <li>Built “Refunds” and “More Item Info” pages aligned to Figma, refining cross-platform styles.</li>
+              <li>Contributed to dashboard integration and Git branching workflows.</li>
             </ul>
           </div>
 
           <div className={styles.entry}>
-            <h3>2D Open-World Game (Java)</h3>
+            <h3>Cancer and Graph Theory</h3>
+            <p><em>Python, NetworkX, NumPy, SciPy</em></p>
             <ul>
-              <li>Modular OOP architecture with A* pathfinding and robust collision logic.</li>
-              <li>Refactored into reusable classes for maintainable AI movement and mechanics.</li>
+              <li>Modeled protein–protein interaction networks to study oncogene connectivity in kidney cancer datasets.</li>
+              <li>Applied graph diffusion / RWR to surface potential hidden cancer driver genes with significance testing.</li>
+              <li>Predicted candidate tumor-related genes via network proximity and graph randomization.</li>
             </ul>
           </div>
 
           <div className={styles.entry}>
-            <h3>Table Check-In Sensor System</h3>
+            <h3>Pomodoro Productivity Web Development</h3>
+            <p><em>React, JavaScript, Azure, GitHub Actions</em></p>
             <ul>
-              <li>Adafruit light/motion sensors for real-time seat occupancy detection.</li>
-              <li>Noise-filtering and timer-based logic to reduce false positives.</li>
+              <li>Built a Pomodoro app with task tracking, timers, and persistent user sessions via APIs.</li>
+              <li>Set up CI/CD on Azure with automated builds/tests using GitHub Actions.</li>
+              <li>Improved responsiveness and API reliability through debugging and refactoring.</li>
+            </ul>
+          </div>
+
+          <div className={styles.entry}>
+            <h3>2D Open-World Game Development</h3>
+            <p><em>Java</em></p>
+            <ul>
+              <li>Implemented tile-based movement, A* pathfinding, and robust collision handling.</li>
+              <li>Refactored into modular OOP classes for scalability and maintainability.</li>
             </ul>
           </div>
         </section>
 
-                {/* Technical Skills - moved below Experience */}
+        {/* Skills */}
         <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>Technical Skills</h2>
+          <h2 className={styles.sectionTitle}>Skills</h2>
           <ul className="skill-list">
+            <li><b>Languages:</b> Python, Java, TypeScript, JavaScript, C, SQL</li>
             <li>
-              <b>Languages:</b> Python, Java, TypeScript/JavaScript, C, C++, SQL, HTML/CSS
-            </li>
-            <li>
-              <b>Frameworks &amp; Libraries:</b> React, Next.js, Tailwind CSS, Chakra UI
-            </li>
-            <li>
-              <b>Databases:</b> MongoDB, MySQL, AWS DynamoDB
-            </li>
-            <li>
-              <b>Tools:</b> Git, REST APIs, VS Code, IntelliJ, PyCharm, GitHub Actions, AWS
+              <b>Tools:</b> React, Next.js, HTML/CSS, Tailwind CSS, Chakra UI, REST APIs, MongoDB, MySQL, Git, AWS, Claude Sonnet
             </li>
           </ul>
         </section>
