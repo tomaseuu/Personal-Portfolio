@@ -21,6 +21,8 @@
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
   background-color: #ffffff;
   box-sizing: border-box;
+
+  margin-bottom: 60px; /* gives room above footer */
 }
 
 .blogImg {
@@ -93,4 +95,64 @@
   justify-content: center;
   gap: 10px;
   width: 100%;
+}
+
+/* ===== MOBILE (≤768px) ===== */
+@media (max-width: 768px) {
+  .pageTitle {
+    font-size: clamp(22px, 7vw, 30px);
+    margin: 10px 0 6px;
+    padding: 0 12px;
+    text-align: left;              /* feels nicer on mobile; change to center if you prefer */
+  }
+
+  .blogPage {
+    width: 92%;
+    margin: 12px auto 80px auto; /* adds bottom space only on mobile */
+    padding: 16px;
+    border-radius: 14px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.12);
+    min-height: auto; /* let it size to content */
+  }
+
+  /* Stack the media + text */
+  .blogContent {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+
+  .blogImg {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  /* Responsive video */
+  .blogImg iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;          /* keeps YouTube nicely proportioned */
+    border-radius: 12px;
+  }
+
+  .blogText {
+    width: 100%;
+    gap: 10px;
+  }
+
+  .blogText p {
+    font-size: 1.05rem;
+    line-height: 1.55;
+  }
+
+  .blogText .posted {
+    font-size: 0.95rem;
+    margin-top: 6px;
+  }
+}
+
+/* ===== EXTRA-SMALL (≤400px) ===== */
+@media (max-width: 400px) {
+  .blogPage { width: 94%; padding: 14px; }
+  .blogText p { font-size: 1rem; }
 }

@@ -2,17 +2,21 @@
 .contactPage {
   color: rgb(251, 251, 251);
   background-color: rgb(78, 105, 152);
-  height: 100vh;
-  overflow: hidden;
-  padding-top: 60px;
-  padding-bottom: 20px;
-  margin: 0;
+
+  min-height: 100dvh;
+  height: auto;
+  overflow: visible;
+  padding: 60px 24px 24px; 
+  margin: 0 auto;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
   align-items: center;
+  gap: 16px;
+
   position: relative;
   width: 100%;
+  box-sizing: border-box;
 }
 
 /* padding: 20px 0 40px 0;*/
@@ -88,4 +92,64 @@
   display: flex;
   flex-direction: column;
   gap: 20px;
+}
+
+
+/* ===== MOBILE (≤768px) ===== */
+@media (max-width: 768px) {
+  .contactPage {
+    padding-top: 40px;
+    padding-bottom: 30px;
+    padding-left: 16px;  /* added space on left */
+    padding-right: 16px; /* added space on right */
+    height: auto;        /* let it expand naturally */
+  }
+
+  .contactPage h1 {
+    font-size: 26px;
+    margin-bottom: 12px;
+  }
+
+  .contactPage p {
+    font-size: 14px;
+    line-height: 1.5;
+    padding: 0 8px; /* extra breathing room */
+  }
+
+  .form {
+    width: 100%;
+    max-width: 500px;
+    padding: 16px;
+    margin: 0 auto;
+    border-radius: 10px;
+  }
+
+  .input[type="text"],
+  .input[type="email"],
+  .textarea {
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  .input[type="submit"] {
+    width: 100%; /* full-width button looks cleaner on mobile */
+    padding: 12px;
+    font-size: 15px;
+  }
+}
+
+/* For extra-small screens (≤400px) */
+@media (max-width: 400px) {
+  .contactPage {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .contactPage h1 {
+    font-size: 24px;
+  }
+
+  .contactPage p {
+    font-size: 13px;
+  }
 }

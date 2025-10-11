@@ -68,3 +68,60 @@
   color: #666;
   line-height: 1.5;
 }
+
+
+/* ===== MOBILE (≤768px) ===== */
+@media (max-width: 768px) {
+  .container {
+    padding: 2rem 1rem;     /* tighter side padding */
+    min-height: auto;       /* let it grow naturally */
+    padding-bottom: 80px;   /* breathing room above footer */
+  }
+
+  .title {
+    font-size: clamp(28px, 8vw, 36px);
+    margin-bottom: 0.25rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    padding: 0 6px;
+    line-height: 1.5;
+  }
+
+  .grid {
+    grid-template-columns: 1fr; /* single column on phones */
+    gap: 1.25rem;
+  }
+
+  .card {
+    padding: 1rem;
+    border-radius: 14px;
+  }
+
+  .imageWrapper { margin-bottom: 0.75rem; }
+
+  .projectTitle {
+    font-size: 1.1rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .projectDescription {
+    font-size: 0.95rem;
+    line-height: 1.55;
+  }
+
+  /* Remove hover jump on touch devices */
+  .card:hover {
+    transform: none;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  }
+}
+
+/* ===== EXTRA-SMALL (≤400px) ===== */
+@media (max-width: 400px) {
+  .container { padding: 1.5rem 0.9rem 72px; }
+  .projectTitle { font-size: 1.05rem; }
+  .projectDescription { font-size: 0.93rem; }
+}

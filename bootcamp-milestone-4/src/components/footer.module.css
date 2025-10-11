@@ -21,3 +21,30 @@
 .footer a:hover {
   text-decoration: underline;
 }
+
+
+/* ===== MOBILE (≤768px) ===== */
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    font-size: 13.5px;
+    padding: 14px 18px;
+    line-height: 1.5;
+    border-top: 1px solid rgba(255,255,255,.15);
+
+    /* Force override if the old height is still present somewhere */
+    height: auto !important;
+  }
+
+  .footer a { font-size: 13.5px; }
+}
+
+/* ===== VERY SMALL (≤400px) ===== */
+@media (max-width: 400px) {
+  .footer {
+    font-size: 12.5px;
+    padding: 10px 12px;
+    line-height: 1.4;
+  }
+  .footer a { font-size: 12.5px; }
+}

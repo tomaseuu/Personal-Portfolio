@@ -60,3 +60,60 @@
 .portfolioPage p {
   text-align: center;
 }
+
+/* ===== MOBILE (≤768px) ===== */
+@media (max-width: 768px) {
+  .portfolioPage {
+    padding: 12px 12px 0;
+  }
+
+  .portfolioPage h1 {
+    font-size: clamp(28px, 8vw, 40px);   /* prevent giant title */
+    margin: 8px 0;
+  }
+
+  .portfolioPage p {
+    font-size: 15px;
+    line-height: 1.55;
+    padding: 0 6px;
+    margin: 0 0 8px;
+  }
+
+  /* Grid: compact, no sideways scroll */
+  .collage {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns on phones */
+    gap: 10px;
+    padding: 10px;
+    max-width: 640px;
+    margin: 0 auto 24px;
+  }
+
+  /* Each figure block */
+  .collageImg {
+    padding: 0;                            /* remove big bottom padding */
+  }
+
+  /* The <Image> inside */
+  .collageImgg {
+    width: 100%;
+    height: auto;                          /* avoid fixed 500px on phones */
+    aspect-ratio: 3 / 4;                   /* consistent tile shape */
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+  }
+
+  .collageFigcaption {
+    font-size: 0.9rem;
+    margin-top: 6px;
+  }
+}
+
+/* Extra-small phones (≤380px): single column if you prefer */
+@media (max-width: 380px) {
+  .collage {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 8px;
+  }
+}

@@ -154,3 +154,70 @@
     font-size: 17px;
   }
 }
+
+/* ===== MOBILE (≤768px) ===== */
+@media (max-width: 768px) {
+  .resumeBody {
+    min-height: auto;        /* let page grow naturally on phones */
+    padding: 0 0 0 0;     /* breathing room above footer */
+  }
+
+  .pageTitle {
+    font-size: clamp(24px, 7vw, 32px);
+    margin-top: 24px;
+    margin-bottom: 16px;
+  }
+
+  .resume {
+    width: 94%;
+    padding: 24px 16px;      /* tighter interior padding */
+    border-radius: 12px;
+    margin-bottom: 60px;     /* extra space before footer */
+    line-height: 1.55;
+  }
+
+  .header {
+    margin-bottom: 18px;
+  }
+
+  .header h2 {
+    font-size: clamp(22px, 6.5vw, 26px);
+    margin-bottom: 8px;
+  }
+
+  .header p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .downloadSection { margin-bottom: 24px; }
+
+  .downloadButton {
+    width: 100%;             /* easy tap target */
+    max-width: 360px;
+    font-size: 16px;
+    padding: 12px 18px;
+  }
+
+  .sectionTitle {
+    font-size: 19px;
+  }
+
+  .entry {
+    margin-bottom: 20px;
+  }
+
+  .entry h3 {
+    font-size: 16.5px;
+  }
+
+  .entry p {
+    font-size: 14.5px;
+  }
+
+  .entry ul {
+    margin: 0 0 10px 16px;  /* smaller indent */
+  }
+}
+
+/* Keep your existing 700px block if you want, or remove it to avoid overlap */
