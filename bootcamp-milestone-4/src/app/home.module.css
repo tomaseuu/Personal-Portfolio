@@ -169,3 +169,93 @@
   object-fit: cover;
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
 }
+
+
+/* ===== MOBILE (≤768px) ===== */
+@media (max-width: 768px) {
+  .page {
+    padding: 12px 12px 24px;
+  }
+
+  /* About header area */
+  .pictureBio {
+    flex-direction: column;           /* stack image above text */
+    gap: 16px;
+    padding: 28px 16px;               /* less padding on phones */
+  }
+
+  .aboutImage img,
+  .thomasImage {
+    width: 180px !important;
+    height: 180px !important;
+    border-radius: 9999px;            /* circular headshot on mobile */
+    object-fit: cover;
+    box-shadow: 0 6px 12px rgba(0,0,0,.12);
+  }
+
+  .aboutText {
+    padding: 0;                       /* remove side padding */
+    text-align: center;               /* center text on phones */
+  }
+  .aboutText h1 { font-size: 22px; margin-bottom: 6px; }
+  .aboutText p  { font-size: 15px; line-height: 1.6; }
+
+  /* Section cards container */
+  .sectionBox {
+    gap: 16px;
+    padding: 16px;                    /* tighter white area */
+  }
+
+  /* Cards */
+  .infoCard {
+    width: 100%;
+    max-width: 560px;                 /* fluid card width for phones */
+    padding: 16px 18px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+  }
+  .infoCard h3 { font-size: 18px; margin-bottom: 8px; }
+  .infoCard p  { font-size: 15px; }
+
+  /* Skills: compact, aligned */
+  .skillsGrid {
+    align-items: flex-start;          /* left-align lines */
+    gap: 8px;
+    margin: 8px 0 0;
+    width: 100%;
+  }
+  .skillItem {
+    gap: 8px;
+    font-size: 16px;
+  }
+  .icon {
+    width: 24px;
+    height: 24px;
+    margin-left: 2px;
+    flex-shrink: 0;
+  }
+
+   .skillsGrid {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;     /* left-align skill items */
+    justify-content: center;     /* center within parent card */
+    gap: 0.7rem;
+    margin: 0 auto;              /* keeps whole list centered */
+    width: fit-content;          /* shrink to content width */
+    padding-left: 10px;          /* small indentation */
+  }
+
+  .skillItem {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 1rem;
+  }
+
+  .icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+  }
+}

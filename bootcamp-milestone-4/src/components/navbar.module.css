@@ -92,3 +92,37 @@
   align-items: center;
   gap: 5px;
 }
+
+/* ===== MOBILE (≤768px) ===== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    align-items: flex-start;
+    padding: 10px 16px;
+  }
+
+  .leftSide {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+ .navbar nav {
+  display: flex;
+  flex-wrap: wrap; /* allow links to wrap if needed */
+  justify-content: center;
+  width: 100%;
+  margin-top: 8px;
+  gap: 8px;
+}
+
+  .navbar a {
+    font-size: 14px;
+    margin: 0 6px;
+    letter-spacing: 1.5px;
+  }
+
+  .socialIcons {
+    gap: 6px;
+  }
+}
