@@ -1,3 +1,4 @@
+/* ===== WRAPPER ===== */
 .blogPage {
   background-color: #ffffff;
   padding: 40px 20px;
@@ -7,6 +8,7 @@
   font-family: "Arial", sans-serif;
 }
 
+/* ===== HEADER ===== */
 .blogPage .intro {
   text-align: center;
   margin-bottom: 30px;
@@ -25,7 +27,20 @@
   line-height: 1.6;
 }
 
-.blogPage .videoPosts {
+/* ===== LIST / GRID ===== */
+.blogContainer {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  margin-bottom: 18px;
+}
+
+.blogPreview {
+  padding: 16px 0;
+  border-bottom: 1px solid #eef0f4;
+}
+
+.blogPage .videoPosts { /* kept for backward compatibility */
   margin-bottom: 40px;
   text-align: center;
 }
@@ -67,6 +82,7 @@
   margin-bottom: 30px;
 }
 
+/* ===== SUBSCRIBE ===== */
 .blogPage .subscribe {
   text-align: center;
   font-weight: bold;
@@ -93,6 +109,7 @@
   background-color: #ff8282;
 }
 
+/* ===== VIDEO EMBED ===== */
 .blogPage iframe {
   display: block;
   margin: 0 auto;
@@ -100,6 +117,44 @@
   border-radius: 8px;
 }
 
+/* ===== PAGE CONTROLS (Prev / Next + X/Y) ===== */
+.pageControls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* bottom-right feel */
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.pageButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #d0d7e2;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #2c3e50;
+  font-weight: 700;
+  line-height: 1;
+  transition: background 0.15s ease, transform 0.08s ease;
+}
+
+.pageButton:hover { background: #f6f8fc; }
+.pageButton:active { transform: translateY(1px); }
+
+.pageNumber {
+  font-size: 14px;
+  color: #5f7996;
+  min-width: 56px;
+  text-align: center;
+}
+
+.disabled {
+  opacity: 0.45;
+  pointer-events: none;
+}
 
 /* ===== MOBILE (≤768px) ===== */
 @media (max-width: 768px) {
@@ -119,6 +174,11 @@
   .blogPage .intro p {
     font-size: 15px;
     line-height: 1.55;
+  }
+
+  .blogContainer {
+    gap: 22px;
+    margin-bottom: 14px;
   }
 
   .blogPage h2 {
@@ -152,6 +212,25 @@
     border-radius: 10px;
   }
 
+  /* Page controls on mobile: centered and touch-friendly */
+  .pageControls {
+    justify-content: center;
+    gap: 10px;
+    margin-top: 14px;
+  }
+
+  .pageButton {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    font-size: 18px;
+  }
+
+  .pageNumber {
+    font-size: 13px;
+    min-width: 52px;
+  }
+
   .blogPage .subscribe {
     padding-bottom: 60px;
     margin-top: 28px;
@@ -161,7 +240,6 @@
     width: 100%;
     max-width: 360px;
   }
-
 }
 
 /* ===== EXTRA-SMALL (≤400px) ===== */
@@ -169,4 +247,5 @@
   .blogPage { width: 95%; padding: 18px 12px; }
   .blogPage .pageTitle { font-size: clamp(22px, 8vw, 30px); }
   .blogPage .postTitle a { font-size: 20px; }
+  .pageButton { font-size: 16px; }
 }

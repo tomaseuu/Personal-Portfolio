@@ -32,6 +32,14 @@
         posted: "July 6, 2024",
         slug: "the-greatest-sophomore-college-weekend",
       },
+            {
+        name: "The GREATEST Sophomore College Weekend",
+        description:
+          "Join me for one of my favorite weekends at Cal Poly SLO, where we celebrated with a delicious hot pot gathering! As part of the Chinese Student Association (CSA), we had a blast bonding over food and fun. From great conversations to unforgettable moments, this video captures all the highlights of our time together. You won’t want to miss it!",
+        image: "https://www.youtube.com/embed/hlmBHxL76kY",
+        posted: "July 6, 2024",
+        slug: "the-greatest-sophomore-college-weekend",
+      },
     ];
 
   export default blogs;
