@@ -5,17 +5,19 @@ import styles from "./blog.module.css";
 import connectDB from "@/database/db";
 import Blog from "@/database/blogSchema";
 
-type PageProps = { searchParams?: { page?: string } };
-
 const PAGE_SIZE = 5;
 
-export default async function Blogs({ searchParams }: PageProps) {
-  const pageParam = searchParams?.page ?? "1";
+export default async function Blogs({
+  searchParams,
+}: {
+  searchParams?: Promise<{ page?: string }>;
+}) {
+  const sp = (await searchParams) ?? {};
+  const pageParam = sp.page ?? "1";
   const page = Math.max(1, parseInt(pageParam, 10) || 1);
 
   await connectDB();
 
-  // Get total count + current page of blogs (newest first)
   const [total, list_of_blogs] = await Promise.all([
     Blog.countDocuments(),
     Blog.find()
@@ -30,7 +32,7 @@ export default async function Blogs({ searchParams }: PageProps) {
   const hasPrev = page > 1;
   const hasNext = page < totalPages;
 
-  if (!list_of_blogs || list_of_blogs.length === 0) {
+  if (!list_of_blogs?.length) {
     return <div>Video Not Found</div>;
   }
 
@@ -42,7 +44,10 @@ export default async function Blogs({ searchParams }: PageProps) {
 
       <div className={styles.blogContainer}>
         {list_of_blogs.map((blog: any, index: number) => (
-          <div key={blog._id?.toString?.() ?? index} className={styles.blogPreview}>
+          <div
+            key={blog._id?.toString?.() ?? index}
+            className={styles.blogPreview}
+          >
             <BlogPreview
               name={blog.name}
               posted={blog.posted}
@@ -55,7 +60,7 @@ export default async function Blogs({ searchParams }: PageProps) {
         ))}
       </div>
 
-      {/* Page controls (bottom-right) */}
+      {/* bottom-right page controls with X/Y */}
       <div className={styles.pageControls}>
         <a
           href={hasPrev ? `/blogs?page=${page - 1}` : "#"}
@@ -64,11 +69,9 @@ export default async function Blogs({ searchParams }: PageProps) {
         >
           ‹
         </a>
-
         <span className={styles.pageNumber}>
           {page}/{totalPages}
         </span>
-
         <a
           href={hasNext ? `/blogs?page=${page + 1}` : "#"}
           className={`${styles.pageButton} ${!hasNext ? styles.disabled : ""}`}
