@@ -77,19 +77,36 @@ export default function Home() {
 
         <div className={styles.infoCard}>
           <h3>Skills</h3>
-          <ul className={styles.skillsList}>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>TypeScript</li>
-            <li>Git</li>
-            <li>MongoDB</li>
-            <li>React</li>
-            <li>Next.js</li>
-            <li>Python</li>
-            <li>Java</li>
-            <li>SQL</li>
-            <li>Microsoft Tools</li>
+        <ul className={styles.skillsGrid}>
+            {[
+              { name: "AWS", src: "/logos/aws.svg" },
+              { name: "Chakra UI", src: "/logos/chakraui.svg" },
+              { name: "CSS", src: "/logos/css.svg" },
+              { name: "Git", src: "/logos/git.svg" },
+              { name: "HTML", src: "/logos/html.svg" },
+              { name: "Java", src: "/logos/java.svg" },
+              { name: "JavaScript", src: "/logos/javascript.svg" },
+              { name: "Microsoft Tools", src: "/logos/microsoft.svg" },
+              { name: "MongoDB", src: "/logos/mongodb.svg" },
+              { name: "MySQL", src: "/logos/mysql.svg" },
+              { name: "Next.js", src: "/logos/nextdotjs.svg" },
+              { name: "Python", src: "/logos/python.svg" },
+              { name: "React", src: "/logos/react.svg" },
+              { name: "SQL", src: "/logos/sql.svg" },
+              { name: "Tailwind CSS", src: "/logos/tailwindcss.svg" },
+              { name: "TypeScript", src: "/logos/typescript.svg" },
+            ].map((skill) => (
+              <li key={skill.name} className={styles.skillItem}>
+                <Image
+                  src={skill.src}
+                  alt={skill.name}
+                  width={30}
+                  height={30}
+                  className={styles.icon}
+                />
+                <span>{skill.name}</span>
+              </li>
+            ))}
           </ul>
         </div>
       </div>
